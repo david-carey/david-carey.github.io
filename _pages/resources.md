@@ -50,6 +50,7 @@ This is a semi-structured collection of sports analytics, statistics, data scien
 
 * Assessment of Physical, Technical, and Tactical Analysis in the Australian Football League: A Systematic Review - <https://link.springer.com/article/10.1186/s40798-022-00518-8>
 * The use of machine learning in performance analysis in invasion games: Umbrella review of reviews - <https://www.tandfonline.com/doi/full/10.1080/02640414.2026.2636863>
+* Unlocking the potential of big data to support tactical performance analysis in professional soccer: A systematic review - <https://onlinelibrary.wiley.com/doi/10.1080/17461391.2020.1747552>
 
 
 ### Sport Analytics Education
@@ -62,11 +63,6 @@ This is a semi-structured collection of sports analytics, statistics, data scien
 ### Communication
 
 * How to watch basketball: https://cleaningtheglass.com/how-to-watch-basketball/
-
-
-### Evaluating sport analytics
-
-* Versatile Verification of Soccer Analytics Models - <https://dtai.cs.kuleuven.be/sports/blog/versatile-verification-of-soccer-analytics-models/>
 
 
 ### Reinforcement learning/AI in sport
@@ -94,7 +90,8 @@ This is a semi-structured collection of sports analytics, statistics, data scien
 * Training Agents for Strategic Curling Through a Unified Reinforcement Learning Framework - <https://www.mdpi.com/2227-7390/14/3/403>
 * Offline multi-agent reinforcement learning for evaluating and optimizing football attacking strategies against low-block defences - <https://www.sciencedirect.com/science/article/pii/S3050544526000125>
 * Deep Reinforcement Learning for Optimizing Penalty Kick Strategies in Football: A Comparative Study of PPO and IPPO - <https://ieeexplore.ieee.org/abstract/document/11539925>
-
+* Support-aware dual-agent reinforcement learning for soccer possession and action valuation with spatial–temporal modeling - <https://link.springer.com/article/10.1007/s41060-026-01328-x>
+* Claude Code can be a football analyst - <https://aflgains.github.io/AIFL/>
 
 ### Strategy proposal and simulation
 
@@ -113,7 +110,7 @@ This is a semi-structured collection of sports analytics, statistics, data scien
 * The Effect of Basketball Analytics Investment on National Basketball Association (NBA) Team Performance
 * Data rich but knowledge poor? The Data-CAPS framework to support data-informed practice and research in high-performance sport 
 * The data dilemma: determining ownership of professional athlete data - <https://www.tandfonline.com/doi/pdf/10.1080/17511321.2026.2669717>
-
+* A survey of organizational structure and operational practices of elite youth football academies and national federations from around the world: A performance and medical perspective - <https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2022.1031721/full>
 
 ### Forecasting crowds
 
@@ -153,6 +150,8 @@ This is a semi-structured collection of sports analytics, statistics, data scien
 * Playing style identification in team sports: A systematic review from statistical dimensionality reduction to unsupervised machine learning - <https://journals.sagepub.com/doi/pdf/10.1177/17479541251372586>
 * A Gaussian Mixture Model Approach for Characterizing Playing Styles of Ice Hockey Players - <https://www.ida.liu.se/research/sportsanalytics/LINHAC/LINHAC25/papers/linhac25-paper7.pdf>
 * Identifying playing styles in football using topic modeling - <https://www.degruyterbrill.com/document/doi/10.1515/jqas-2025-0154/html>
+* Playing style identification in team sports: A systematic review from statistical dimensionality reduction to unsupervised machine learning - <https://journals.sagepub.com/doi/abs/10.1177/17479541251372586>
+* Models in the War Room: Translating random forest predictions into player comps - <https://journals.sagepub.com/doi/pdf/10.1177/22150218261472166>
 
 
 ### Forecasting player performance
@@ -189,11 +188,13 @@ This is a semi-structured collection of sports analytics, statistics, data scien
 * Bayesian GARCH modeling of functional sports data - <https://link.springer.com/article/10.1007/s10260-022-00656-z>
 * Filling the gaps: A multiple imputation approach to estimating aging curves in baseball - <https://content.iospress.com/download/journal-of-sports-analytics/jsa240744?id=journal-of-sports-analytics%2Fjsa240744>
 * Longitudinal performance trajectories of young female sprint runners: a new tool to predict performance progression - <https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2024.1491064/full>
-* Modelling between- and within-season trajectories in elite athletic performance data - <https://arxiv.org/html/2405.17214v1>
+* Modelling between- and within-season trajectories in elite athletic performance data - <https://academic.oup.com/jrsssc/article/75/4/988/8456346?login=false>
 * Quantifying the limits of human athletic performance: a Bayesian analysis of elite decathletes - <https://www.degruyterbrill.com/document/doi/10.1515/jqas-2026-0026/html>
 * The declining age of peak performance in the Australian Football League: a position-dependent analysis (2012–2025) - <https://www.sciencedirect.com/science/article/pii/S1440244026002756?via%3Dihub>
-* Quantifying the limits of human athletic performance: a Bayesian analysis of elite decathletes - <https://www.degruyterbrill.com/document/doi/10.1515/jqas-2026-0026/html>
-* The declining age of peak performance in the Australian Football League: a position-dependent analysis (2012–2025) - <https://www.sciencedirect.com/science/article/pii/S1440244026002756?via%3Dihub>
+* Deep Learning and Transfer Learning Architectures for English Premier League Player Performance Forecasting - <https://arxiv.org/pdf/2405.02412> (rank correlation)
+* Modelling Athletic Ageing Relative to an Estimated Performance Envelope - <https://arxiv.org/html/2608.06635>
+* Forecasting the Future Development in Quality and Value of Professional Football Players - <https://www.mdpi.com/2076-3417/15/16/8916>
+* Competitive performance as a discriminator of doping status in elite athletes - <https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/full/10.1002/dta.3563>
 
 #### Between-league forecasting
 
@@ -212,13 +213,14 @@ This is a semi-structured collection of sports analytics, statistics, data scien
 * A framework for statistical modelling of the extremes of longitudinal data, applied to elite swimming - <https://arxiv.org/pdf/2306.12419>
 
 
+
 ### Racing sports
 
 * An analysis of pacing profiles in sprint kayak racing using functional principal components and Hidden Markov Models - <https://arxiv.org/pdf/2407.07120>
 * Analytics of Pacing Development in Men’s Sculling - <https://journals.humankinetics.com/view/journals/ijspp/20/9/article-p1215.xml>
 * Bayesian additive regression trees (BART) for prediction and correction of winning times in kayak and canoe racing - <https://www.degruyterbrill.com/document/doi/10.1515/jqas-2024-0049/html>
 
-### Drafting/Talent ID
+
 ### Drafting/Talent ID
 
 * Draft efficiency - [https://statsbylopez.com/2017/04/25/evaluating-the-evaluators/](https://statsbylopez.com/2017/04/25/evaluating-the-evaluators/)
@@ -241,7 +243,7 @@ This is a semi-structured collection of sports analytics, statistics, data scien
   * Open data: <https://opal.latrobe.edu.au/articles/dataset/Meta_xlsx/24967014>
 * A Bayesian Approach to Estimating a National Hockey League Draft Value Pick Chart with Bounds - <https://www.ida.liu.se/research/sportsanalytics/LINHAC/LINHAC26/papers/linhac26-paper31-zhou.pdf>
 * Talent identification in soccer using a one-class support vector machine - <https://reference-global.com/download/article/10.2478/ijcss-2019-0021.pdf>
-* Talent identification in soccer using a one-class support vector machine - <https://reference-global.com/download/article/10.2478/ijcss-2019-0021.pdf>
+* Talent identification is not just a prediction problem: A sequential decision framework for football selection under uncertainty - <https://www.sciencedirect.com/science/article/pii/S3051268926000747>
 
 #### Recruiter perspectives
 
@@ -265,7 +267,9 @@ This is a semi-structured collection of sports analytics, statistics, data scien
 * <https://tonyelhabr.rbind.io/posts/soccer-meta-analytics/>
 * The SIDO Performance Model for League of Legends - <https://arxiv.org/pdf/2403.04873>
 * The Do's and Don'ts of Sports Metrics: The Tennis ATP Leaderboard - <https://www.tandfonline.com/doi/full/10.1080/09332480.2017.1302717>
-
+* Year-to-Year Metric Stability in Elite Football: A Positional Analysis Across the Big Five European Leagues - <https://sportrxiv.org/index.php/server/preprint/view/954>
+* Versatile Verification of Soccer Analytics Models - <https://dtai.cs.kuleuven.be/sports/blog/versatile-verification-of-soccer-analytics-models/>
+* Model quality in football: Quantifying the quality of an Expected Threat model - <https://arxiv.org/abs/2604.21087>
 
 ### In-game win probability & momentum
 
@@ -311,7 +315,7 @@ Basketball:
 * Understanding team collapse via probabilistic graphical models - <https://arxiv.org/pdf/2402.10243>
 * Having a ball: evaluating scoring streaks and game excitement using in-match trend estimation - <https://link.springer.com/article/10.1007/s10182-022-00452-w>
 * A Deep Learning Based Approach for Live Win Probability in NBA Games Using Play-by-Play Events and Compact Game State - <https://link.springer.com/chapter/10.1007/978-3-032-27272-0_7>
-* A Deep Learning Based Approach for Live Win Probability in NBA Games Using Play-by-Play Events and Compact Game State - <https://link.springer.com/chapter/10.1007/978-3-032-27272-0_7>
+
 
 ### Match prediction & Team rating models
 
@@ -341,7 +345,8 @@ Basketball:
 * Pairwise-Elo rating system - <https://doi.org/10.1515/jqas-2025-0150>
 * Bayesian weighted discrete-time dynamic models for association football prediction - <https://doi.org/10.1093/jrsssc/qlag032>
 * Constructing Football Club Ratings with League Strength Awareness Using a Modified Glicko Model - <https://link.springer.com/chapter/10.1007/978-3-032-27272-0_4>
-* Constructing Football Club Ratings with League Strength Awareness Using a Modified Glicko Model - <https://link.springer.com/chapter/10.1007/978-3-032-27272-0_4>
+* B-CLAD: A Bayesian Competition-Linked Attack–Defence Model for Team Strength - <https://dtai.cs.kuleuven.be/events/MLSA26/papers/MLSA26_paper_380.pdf>
+* Shot-Level xG for Exact Outcome Prediction in Soccer: A Poisson Binomial Approach - <https://dtai.cs.kuleuven.be/events/MLSA26/papers/MLSA26_paper_385.pdf>
 
 
 #### Tipping models
@@ -357,9 +362,12 @@ Basketball:
 
 * Which indicators matter? Using performance indicators to predict in-game success-related events in association football - <https://sciendo.com/article/10.2478/ijcss-2025-0011>
   * <https://github.com/SteffenLa/Shortterm_Soccer_Event_Prediction>
+* A validated framework of offensive criteria for multi-criteria decision-making in football: A systematic review, qualitative meta-synthesis, and e-delphi study - <https://journals.sagepub.com/doi/full/10.1177/22150218261487472>
 
 
 ### Causal Inference in sport
+
+* Framing Causal Questions in Sports Analytics - <https://arxiv.org/abs/2505.11841>
 
 * Causal problems involving football strategy - <http://www.mathsportinternational.com/MathSport2023Proceedings.pdf#page=37>
 * Is Soccer Wrong About Long Shots? - [https://fivethirtyeight.com/features/is-soccer-wrong-about-long-shots/](https://fivethirtyeight.com/features/is-soccer-wrong-about-long-shots/) - blog
@@ -378,6 +386,10 @@ Basketball:
 * FROM GRAPES AND PRUNES TO APPLES AND APPLES: USING MATCHED METHODS TO ESTIMATE OPTIMAL ZONE ENTRY DECISION-MAKING IN THE NATIONAL HOCKEY LEAGUE - <https://rpubs.com/atoumi/zone-entries-nhl>
 * Offensive Personnel vs. Men in the Box: A Football Causality Tutorial - <https://web.archive.org/web/20230327192059/https://www.footballoutsiders.com/stat-analysis/2019/offensive-personnel-men-box>
 * The use of directed acyclic graphs (DAGs) in physical activity and nutrition research - <https://sportrxiv.org/index.php/server/preprint/view/556/version/716>
+* Causal effect analysis of serving performance using double machine learning - <https://pmc.ncbi.nlm.nih.gov/articles/PMC12764002/>
+* How much does Home Field Advantage matter in Soccer Games? A causal inference approach for English Premier League analysis - <https://arxiv.org/html/2205.07193v2>
+* Causal Analysis of Tactics in Soccer: The Case of Throw-ins - <https://www.sfu.ca/~tswartz/papers/throwins.pdf>
+<!-- * Relative Rest Index and Match Performance in European Multi-Competition Men’s Professional Soccer: A Revised All-Competition Calculation and Selection Mechanism Analysis -->
 
 ### Decision making
 
@@ -419,6 +431,9 @@ Basketball:
 * A hierarchical approach for evaluating athlete performance with an application in elite basketball - <https://www.nature.com/articles/s41598-024-51232-2>
 * Five Bowlers in Eighteen Years: The Persistence and Rarity of Death-Over Skill in the IPL - <https://www.cs.columbia.edu/~misra/death-bowling-2026.pdf>
 * Vaibhav Sooryavanshi: the beast T20 made - <https://www.espncricinfo.com/story/why-vaibhav-sooryavanshi-is-head-and-shoulders-above-the-rest-as-a-t20-batter-1535851>
+* From player actions to player profiles: Development and validation of a context-adjusted, position-specific Player Stat Index in elite European football - <https://journals.sagepub.com/doi/full/10.1177/22150218261497769>
+* An integrated quantitative framework for multidimensional player assessment in youth football - <https://www.tandfonline.com/doi/full/10.1080/24733938.2026.2758709#abstract>
+* A Dirichlet-Multinomial model for uncertainty-aware lineup evaluation in basketball - <https://www.nature.com/articles/s41598-026-82378-w_reference.pdf>
 
 #### Multi-trial/test events
 
@@ -460,6 +475,8 @@ Basketball:
   * <https://dtai.cs.kuleuven.be/sports/blog/how-data-availability-affects-the-ability-to-learn-good-xg-models/>
 * A Goal Scoring Probability Model for Shots Based on Synchronized Positional and Event Data in Football (Soccer) - <https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2021.624475/full>
 * The Kos angle, an optimizing parameter for football expected goals - <https://reference-global.com/download/article/10.2478/ijcss-2023-0010.pdf>
+* The Shot Chain: Going Beyond the Traditional Expected Goals Model - <https://www.youtube.com/watch?v=BWi85tLnyGA>
+* A new ensemble of metrics for quantifying free-throw shooting performance using NBA player-tracking data - <https://www.nature.com/articles/s41598-026-78848-w>
 
 
 #### Golf
@@ -521,6 +538,7 @@ Soccer
     * A Graph Neural Network deep-dive into successful counterattacks - <https://arxiv.org/pdf/2411.17450>
 * A critical study of event-based possession state value frameworks in soccer
 * Decoding attacking success in soccer – a data-driven analysis of expected possession value in the Bundesliga - <https://www.degruyterbrill.com/document/doi/10.1515/jqas-2025-0053/html>
+* How Long Do Actions Echo? An Analysis of How Defining the “Near Future” Changes Player Evaluation in Possession Value Models - <https://dtai.cs.kuleuven.be/events/MLSA26/papers/MLSA26_paper_482.pdf>
 
 NFL
 
@@ -533,6 +551,11 @@ Rugby
 * The expected value of possession in professional rugby league match-play - [https://pubmed.ncbi.nlm.nih.gov/26190116/](https://pubmed.ncbi.nlm.nih.gov/26190116/)
 * A Bayesian Mixture Model Approach to Expected Possession Values in Rugby League - <https://arxiv.org/abs/2212.10904>
   * https://twitter.com/Tom_Sawczuk/status/1605912679033409536?t=9NvfKA107sTXa-wjkPyhuQ&s=03
+
+Hockey
+
+* Bayesian Space-Time Models for Expected Possession added Value - <https://hockey-graphs.com/2021/07/06/bayesian-space-time-models-for-expected-possession-added-value-part-1-of-2/>
+  * <https://github.com/brenkumi/BigDataCup2021>
 
 #### Action valuation
 
@@ -670,7 +693,8 @@ Rugby
 * Measuring Off-Ball Movement Using Broadcast Tracking & Event Data - <https://www.gradientsports.com/blog/measuring-off-ball-movement-using-broadcast-tracking-event-data>
 * PathCRF: Ball-Free Soccer Event Detection via Possession Path Inference from Player Trajectories - <https://arxiv.org/abs/2602.12080>
 * Clustering Tactical Patterns in Football: Time Series Features from Tracking Data - <https://link.springer.com/chapter/10.1007/978-3-032-27272-0_8>
-* Clustering Tactical Patterns in Football: Time Series Features from Tracking Data - <https://link.springer.com/chapter/10.1007/978-3-032-27272-0_8>
+* Off-the-ball behaviors in elite football using spatiotemporal tracking data: a scoping review - <https://www.tandfonline.com/doi/full/10.1080/24733938.2026.2713521#d1e275>
+* Dimensionality reduction of space-related metrics in elite football using factor analysis - <https://www.tandfonline.com/doi/full/10.1080/02640414.2026.2763159#d1e746>
 
 #### Role assignment
 
@@ -678,7 +702,7 @@ Rugby
 * Dynamic analysis of team strategy in professional football - <https://static.capabiliaserver.com/frontend/clients/barcanew/wp_prod/wp-content/uploads/2020/01/56ce723e-barca-conference-paper-laurie-shaw.pdf>
 * Spatial roles in hockey special teams - <https://www.degruyterbrill.com/document/doi/10.1515/jqas-2023-0019/html?lang=en>
 * Decoding Defensive Coverage Responsibilities in American Football Using Factorized Attention-Based Transformer Models - <https://link.springer.com/chapter/10.1007/978-3-032-27272-0_12>
-* Decoding Defensive Coverage Responsibilities in American Football Using Factorized Attention-Based Transformer Models - <https://link.springer.com/chapter/10.1007/978-3-032-27272-0_12>
+
 
 #### Formations
 
@@ -688,6 +712,7 @@ Rugby
 * Automatic detection of tactical states in football based on player and ball position - <https://journals.sagepub.com/doi/pdf/10.1177/22150218261432789>
 * Different formations, different patterns: An integrated approach combining entropy, machine learning, and XAI to analyze passing networks in soccer - <https://www.tandfonline.com/doi/full/10.1080/02640414.2026.2698256#abstract>
 * Same formation, different styles: An exploratory study of clustering playing style of teams in 4-3-3 formation in elite soccer - <https://journals.sagepub.com/doi/full/10.1177/17479541261476911>
+* Do nominal formations retain their spatial distinctiveness during attacking sequences ending in goals? A spatiotemporal analysis of the 4-2-3-1, 4-3-3, and 4-4-2 formations - <https://journals.sagepub.com/doi/full/10.1177/17479541261498587>
 
 
 #### Play retrieval/similarity
@@ -729,6 +754,7 @@ Rugby
 * Predicting NFL running back rushing yards using Hierarchical Bayesian Linear Regression - <https://rpubs.com/JamesRAngus/BayesianStatsAss3>
 * Beyond the Yard Line: Accommodating Rounded Sports Data in Statistical Models - <https://doi.org/10.1080/00031305.2025.2604812>
 * Bayesian multilevel step-and-turn models for evaluating player movement in American football - <https://arxiv.org/abs/2603.17866>
+* Punt Returns - Using the Math to Find the Path - <https://www.youtube.com/watch?v=IuYmBC1dyNs> <https://www.kaggle.com/code/robynritchie/punt-returns-using-the-math-to-find-the-path>
 
 #### Trajectory prediction ('ghosting')
 
@@ -798,6 +824,7 @@ Rugby
 * Methods to assess validity of positioning systems in team sports: can we do better? - [https://bmjopensem.bmj.com/content/bmjosem/9/1/e001496.full.pdf](https://bmjopensem.bmj.com/content/bmjosem/9/1/e001496.full.pdf)
 * Challenges and considerations in determining the quality of electronic performance & tracking systems for team sports - <https://www.frontiersin.org/articles/10.3389/fspor.2023.1266522/abstract>
 * FIFA Innovation Programme Challenge 2 case study: Lower-limb mounted devices within football - <https://journals.sagepub.com/doi/full/10.1177/17479541261421835>
+* Not all player load equations are equivalent: formula choice alters magnitude and interpretation of optical tracking-derived load in elite football - <https://www.tandfonline.com/doi/full/10.1080/24733938.2026.2756376#d1e262>
 
 #### Fitness-Fatigue models
 
@@ -822,7 +849,9 @@ Rugby
 * Do coaches believe they can predict athletes’ responses to training? An international survey of coaches’ beliefs regarding the predictability of training-induced adaptations - <https://doi.org/10.1177/17479541251361617>
 * Training Load Variables in Elite Youth Soccer: Is a Data Reduction Approach Consistent Across Different Age Groups? - <https://doi.org/10.1123/ijspp.2025-0050>
 * Mathematical modeling and optimization of athletic performance: tapering and periodization - <https://www.degruyterbrill.com/document/doi/10.1515/jqas-2025-0077/html>
-
+* A comparison of methods to generate adaptive reference ranges in longitudinal monitoring - <https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0247338>
+* Beyond static thresholds: adaptive reference ranges as a complementary framework for interpreting longitudinal baseline concussion testing in jockeys - <https://www.jsams.org/article/S1440-2440(26)00659-6/fulltext>
+* Monitoring Jump Strategy and Performance in Youth Academy Footballers: Signal-to-Noise Ratio Analysis Across Maturation and Growth-Related Injuries - <https://www.ovid.com/journals/ejoss/fulltext/10.1002/ejsc.70289~monitoring-jump-strategy-and-performance-in-youth-academy>
 
 #### Non-invasive monitoring
 
@@ -831,6 +860,12 @@ Rugby
 * A Methodological Comparison of Protocols and Analytical Techniques to Assess Submaximal Fitness Tests Outcome Measures - <>
 * Predicting the difference between intent and perception with transformer using athlete self-report measures in sports training - <https://www.sciencedirect.com/science/article/pii/S0952197625033470>
 * Minimal Number of Events Required for Acceleration–Speed Profiling in Elite Women’s Soccer - <https://journals.humankinetics.com/view/journals/ijspp/18/12/article-p1457.xml>
+
+
+#### Monitoring for doping
+
+* The Athlete Biological Passport - <https://www.researchgate.net/profile/Pierre-Sottas/publication/51150787_The_Athlete_Biological_Passport/links/5fc934ad45851568d13a63b5/The-Athlete-Biological-Passport.pdf>
+* The Athlete Biological Passport: How to Personalize Anti-Doping Testing across an Athlete's Career? - <https://pubmed.ncbi.nlm.nih.gov/28578329/>
 
 
 #### Training plan generation and optimisation
@@ -887,6 +922,8 @@ Rugby
 * Towards High-Accuracy Athletic Injury Predictions Using a First-Principles Modelling Approach: Theory to (Future) Practice - <https://link.springer.com/article/10.1007/s40279-026-02435-2>
 * Injury prediction in elite women’s football: an integrative machine learning-based decision-support framework - <https://www.nature.com/articles/s41746-026-02937-3>
 * Using Machine Learning to Explain Recreational Running Injury: An Exploratory Classification Analysis - <https://journals.humankinetics.com/view/journals/jsr/aop/article-10.1123-jsr.2026-0073/article-10.1123-jsr.2026-0073.xml>
+* Forecasting football injuries by combining screening, monitoring and machine learning - <https://www.tandfonline.com/doi/full/10.1080/24733938.2022.2095006>
+* Trustworthy AI for multimodal load-response modelling in team sports: a scoping review and full-text validation audit - <https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2026.2001654/full#s2>
 
 #### Running and wearables
 
@@ -914,9 +951,18 @@ Rugby
   * Machine Learning Based Estimation of Structure-Specific Load around the Ankle and Knee Joint during Running Using IMU Data - <https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2026.1710980/abstract>
   * Why do we run? A cross-sectional analysis of motivation profiles and training characteristics in the Garmin-RUNSAFE running health cohort study - <https://www.sciencedirect.com/science/article/pii/S1440244026002355>
 * An Accelerometer-Equipped Running Watch Provides a Valid Estimate of Peak Vertical Ground Reaction Force and Cumulative Weighted Damage: A Cross-Sectional Laboratory Study - <https://onlinelibrary.wiley.com/doi/full/10.1002/ejsc.70215>
+* Prediction of ground reaction force waveforms using consumer-grade wearable devices and a convolutional neural network - <https://www.nature.com/articles/s41598-026-63972-4#Tab2>
+
+
+
+#### Cognitive testing
+
+* Testing transfer effects of domain-general cognitive abilities to domain-specific decision making in Soccer: Are basic cognitive abilities related to creativity and intelligent decision making? - <https://www.sciencedirect.com/science/article/pii/S1469029226002116>
 
 
 #### Match demands
+
+* “Train as You Play” or “Play as You Train”? Rethinking the Role of Match Data in Guiding Training Prescription - <https://doi.org/10.1123/ijspp.2026-0281>
 
 * Analysis of the worst-case scenarios in an elite football team: Towards a better understanding and application - <https://www.tandfonline.com/doi/full/10.1080/02640414.2021.1902138>
 * Benchmarking the Physical Performance Qualities in Women’s Football: A Systematic Review and Meta-Analysis Across the Performance Scale - <https://osf.io/preprints/osf/th72c> and <https://fifawomensdevelopmentprogramme.shinyapps.io/FIFA_Womens_Profiling/>
@@ -928,6 +974,7 @@ Rugby
 * A comparison of match demands using ball-in-play versus whole-match data in the 2023 super rugby Américas champion team - <https://journals.sagepub.com/doi/abs/10.1177/17479541261424584>
 * Unmasking speed curve anomalies in team sports: a practical guideline for data treatment and interpretation - <https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2026.1750588/full>
 * Interaction effects between possession status and percentage: insights from modeling match-running performance across possession status in male soccer - <https://www.termedia.pl/Interaction-effects-between-possession-status-and-percentage-r-ninsights-from-modeling-match-running-performance-across-r-npossession-status-in-male-soccer,78,56160,1,1.html>
+* Global Positioning System–Derived Match Demands and Their Association With On-Field Technical Performance in Elite Australian Football League Women’s (AFLW) Athletes - <https://journals.humankinetics.com/view/journals/ijspp/aop/article-10.1123-ijspp.2025-0602/article-10.1123-ijspp.2025-0602.xml>
 
 #### Opinions and commentaries/Open Science
 
@@ -938,9 +985,11 @@ Rugby
 
 #### Sport science with open data/code
 
+* Journal of Sports Sciences data sharing policy update 2026 - <https://www.tandfonline.com/doi/full/10.1080/02640414.2026.2750698>
+
 * Delaying Early Morning Training Time in Swimmers: Effects on Sleep, Recovery and Performance—A Randomized Controlled Trial - <https://link.springer.com/article/10.1186/s40798-026-01086-x>
-
-
+* Replication Data for: Injury Prediction In Competitive Runners With Machine Learning - <https://dataverse.nl/dataset.xhtml?persistentId=doi:10.34894/UWU9PV>
+* Dataset for" Prevalence, Burden and Risk Markers of Health Problems in HYROX Athletes: A 12-Week Prospective Cohort Study" - <https://researchdata.bath.ac.uk/1699/>
 
 
 
@@ -959,6 +1008,8 @@ Rugby
 * NBA injuries - <https://github.com/mxufc29/nbainjuries/>
 * Shortterm_Soccer_Event_Prediction - <https://github.com/SteffenLa/Shortterm_Soccer_Event_Prediction>
 * SkillCorner/opendata - <https://github.com/SkillCorner/opendata>
+  * opendata-basketball - <https://github.com/SkillCorner/opendata-basketball>
+* Football Match Results and Goal Timing, 91 Leagues - <https://zenodo.org/records/22295584>
 
 
 - Tennis - https://github.com/skoval/deuce
@@ -976,6 +1027,7 @@ Rugby
 - WNBL - [https://github.com/jacquietran/wnblr](https://github.com/jacquietran/wnblr)
 - NBA - [https://www.kaggle.com/datasets/wyattowalsh/basketball](https://www.kaggle.com/datasets/wyattowalsh/basketball)
 - Swimming - <https://cran.r-project.org/web/packages/SwimmeR/index.html>
+- Gymnastics - <https://gym-scores.github.io/>
 
 
 * [https://twitter.com/DSamangy/status/1492206283214114817?t=by17xVuXOVQBr0-eacK7QQ&amp;s=03](https://twitter.com/DSamangy/status/1492206283214114817?t=by17xVuXOVQBr0-eacK7QQ&s=03)
@@ -995,6 +1047,7 @@ Rugby
 * NFL 1st and Future - Impact Detection - [https://www.kaggle.com/competitions/nfl-impact-detection](https://www.kaggle.com/competitions/nfl-impact-detection)
 * 1st and Future - Player Contact Detection - [https://www.kaggle.com/competitions/nfl-player-contact-detection/overview](https://www.kaggle.com/competitions/nfl-player-contact-detection/overview)
 * NBA Player Shooting Motions: A Data Dump - <https://www.inpredictable.com/2021/01/nba-player-shooting-motions-data-dump.html?m=1&s=03>
+  * <https://github.com/SkillCorner/opendata-basketball>
 * CSAS 2025 Data Challenge Pitcher/batter interaction in baseball games - <https://www.kaggle.com/competitions/csas-2025-data-challenge>
 * CSAS 2026 Data Challenge Curling Power Play - <https://statds.org/events/csas2026/challenge.html>
 * Stathletes Big Data Cup (Ice Hockey) - <https://stathletes.com/big-data-cup>
@@ -1024,11 +1077,16 @@ Rugby
 * AthletePose3D: A Benchmark Dataset for 3D Human Pose Estimation and Kinematic Validation in Athletic Movements - <https://openaccess.thecvf.com/content/CVPR2025W/CVSPORTS/papers/Yeung_AthletePose3D_A_Benchmark_Dataset_for_3D_Human_Pose_Estimation_and_CVPRW_2025_paper.pdf>
 * SportsPose- A Dynamic 3D sports pose dataset - <https://openaccess.thecvf.com/content/CVPR2023W/CVSports/papers/Ingwersen_SportsPose_-_A_Dynamic_3D_Sports_Pose_Dataset_CVPRW_2023_paper.pdf>
 
-### LLMs and sport data
+### LLMs and VLMs for sport
 
 * SPORTU: A Comprehensive Sports Understanding Benchmark for Multimodal Large Language Models - <https://arxiv.org/html/2410.08474v4>
 * Language and Multimodal Models in Sports: A Survey of Datasets and Applications - <https://arxiv.org/html/2406.12252v1>
 * DeepSport: A Multimodal Large Language Model for Comprehensive Sports Video Reasoning via Agentic Reinforcement Learning - <https://arxiv.org/pdf/2511.12908>
+* SoccerMaster: A Vision Foundation Model for Soccer Understanding - <https://haolinyang-hlyang.github.io/SoccerMaster/>
+* BasketVision: Benchmarking MLLMs' Grasp of Complex Dynamic Systems - <https://dl.acm.org/doi/10.1145/3784833.3784850>
+* SportQA: A Benchmark for Sports Understanding in Large Language Models - <https://arxiv.org/abs/2402.15862>
+* SportR: A Benchmark for Multimodal Large Language Model Reasoning in Sports - <(https://arxiv.org/abs/2511.06499)>
+* FineBadminton: A Multi-Level Dataset for Fine-Grained Badminton Video Understanding - <https://arxiv.org/abs/2508.07554>
 
 ### Open data for science
 
@@ -1067,7 +1125,7 @@ Rugby
 
 * EECS 4422 Computer Vision - <https://www.eecs.yorku.ca/~kosta/Courses/EECS4422/>
 * Convolutional Neural Networks (CNNs / ConvNets) notes - <https://cs231n.github.io/convolutional-networks/#conv>
-
+* libreyolo - <https://github.com/LibreYOLO/libreyolo>
 
 ### Annotation tools
 
@@ -1084,6 +1142,7 @@ Rugby
 * SoccerNet 2023 Challenges Results - <https://arxiv.org/pdf/2309.06006.pdf>
 * SoccerNet 2025 - <https://www.soccer-net.org/challenges/2025>
 * SoccerNet 2025 Challenges Results - <https://arxiv.org/abs/2508.19182>
+* SoccerNet-FoulRet: Retrieving Semantically Similar Soccer Foul Videos - <>
 * <https://github.com/roboflow/supervision>
 * Broadcast analytics – an evaluation of video-based tracking systems with constrained player visibility - <https://www.tandfonline.com/doi/abs/10.1080/24733938.2025.2533808>
 * A Survey of Deep Learning in Sports Applications: Perception, Comprehension, and Decision - <https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10938940>
@@ -1162,9 +1221,15 @@ Rugby
 * Automatic event detection in association football using broadcast-derived tracking data - <https://link.springer.com/article/10.1007/s12283-026-00549-4>
 * BasketEvent: Understanding Who Did What and When in Basketball Videos - <https://arxiv.org/abs/2607.21267> and project: <https://zhangyu2003.github.io/BasketEvent/> and data: <https://huggingface.co/datasets/zaywas/BasketEvent> 
 
+#### Action quality assessment (AQA)
+
+* Enhancing Long-Term Action Quality Assessment: A Dual-Modality Dataset and Causal Cross-Modal Framework for Trampoline Gymnastics - <https://www.mdpi.com/1424-8220/25/18/5824>
+* GoldToken: Routine-Level Assessment and Gold-Exemplar Retrieval in Trampoline Gymnastics - <https://arxiv.org/pdf/2612.01068>
+
 #### Pose estimation and applications
 
 * Nonverbal Behaviour in Football: A 3D Pose-Based Analysis of Player Expressions and Observer Perceptions - <https://link.springer.com/article/10.1007/s10919-026-00503-9>
+* Does 3D Pose Improve Action Valuation in Football? An Empirical Study of Pose Representations and Learning Objectives - <https://arxiv.org/pdf/2610.38308>
 
 #### Sport camera calibration
 
@@ -1207,7 +1272,7 @@ Rugby
 * Reliability of artificial intelligence-driven markerless motion capture in gait analyses of healthy adults - <https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0316119>
 * Evaluation of a Markerless Motion Capture System for Measuring Mechanical Work in Tennis Strokes - <https://researchportal.bath.ac.uk/en/publications/evaluation-of-a-markerless-motion-capture-system-for-measuring-me>
 * Evaluation of a custom trained human pose estimation model for kinematic analysis of pole vault performance - <https://www.tandfonline.com/doi/pdf/10.1080/02640414.2025.2490418>
-
+* The compromise between accuracy and computational cost: system requirements of a markerless motion analysis tool for workload monitoring in tennis - <https://pmc.ncbi.nlm.nih.gov/articles/PMC13788813/>
 
 
 ### CV in biomech
@@ -1360,6 +1425,7 @@ Rugby
 
 * Abandon Statistical Significance - [http://www.stat.columbia.edu/~gelman/research/unpublished/amstat.draft2.pdf](http://www.stat.columbia.edu/~gelman/research/unpublished/amstat.draft2.pdf)
 * Scientists rise up against statistical significance - [https://www.nature.com/articles/d41586-019-00857-9](https://www.nature.com/articles/d41586-019-00857-9)
+* What P-Values Can (and Cannot) Tell Us in Clinical Neurology - <https://movementdisorders.onlinelibrary.wiley.com/doi/10.1002/mds.70503>
 
 ### Meaningful change & effect sizes
 
@@ -1403,6 +1469,7 @@ Rugby
 * Introducing a new “Preliminary Report” submission category for small-sample intervention studies: viewpoints from external experts - <https://www.tandfonline.com/doi/full/10.1080/24733938.2026.2624922#d1e290>
 * Data rich but knowledge poor? The Data-CAPS framework to support data-informed practice and research in high-performance sport 
 * The Uptake of Preregistration, and Its Impact on the Proportion of Supported Hypotheses, in Sports Science - <https://link.springer.com/article/10.1007/s40279-026-02451-2>
+* Count games not athletes? The problem of pseudoreplication when analysing small-sided team games - <https://www.tandfonline.com/doi/full/10.1080/24733938.2026.2756329#abstract>
 
 ### Exploratory research
 
@@ -1424,6 +1491,7 @@ Rugby
 * A practical guide and power analysis for GLMMs: detecting among treatment variation in random effects - <https://peerj.com/articles/1226/>
 * Sample Size Justification - <https://osf.io/preprints/psyarxiv/9d3yf_v1>
 * Sample Size Calculations in R: Money vs. Power - <https://arelbundock.com/posts/money_and_power/index.html>
+* Dealing with the challenges of small populations: improving research in patients with rare diseases and elite athletes - <https://www.sciencedirect.com/science/article/pii/S1440244026006444>
 
 #### Packages and tools
 
@@ -1443,7 +1511,7 @@ Rugby
 * Goal-Driven Flexible Bayesian Design - <https://www.fharrell.com/talk/gdesign/?t=IZL5GgMdxpzYnIEAiBlxnA&s=03>
 * Statistical Design and Analysis Plan for Sequential Parallel-Group RCT for COVID-19 - <https://hbiostat.org/proj/covid19/bayesplan.html>
 * Borrowing Information Across Outcomes - <https://www.fharrell.com/post/yborrow/>
-* 
+* Adaptive platform trials: definition, design, conduct and reporting considerations - <https://www.nature.com/articles/s41573-019-0034-3>
 
 
 ### Decision making
@@ -1550,6 +1618,7 @@ Common statistical tests are linear models (or: how to teach stats) - [https://l
 * Reflections on FDA Draft Guidance on Bayesian Methods in Trials—Protecting Scientific Integrity and Evidentiary Standards - <https://jamanetwork.com/journals/jama/fullarticle/2847013>
 * Visualize a Bayesian model in R using likelihood, prior, and posterior - <https://discourse.mc-stan.org/t/visualize-bayesian-model/33435>
 * Prior Choice Recommendations - <https://github.com/stan-dev/stan/wiki/Prior-Choice-Recommendations>
+* Bayesian Analysis Reporting Guidelines - <https://www.nature.com/articles/s41562-021-01177-7>
 
 #### Bayesian and sport
 
@@ -1624,6 +1693,7 @@ Common statistical tests are linear models (or: how to teach stats) - [https://l
 * Proportional Odds Model Power Calculations for Ordinal and Mixed Ordinal/Continuous Outcomes - <https://www.fharrell.com/post/pop/>
 * Borrowing Information Across Outcomes - <https://www.fharrell.com/post/yborrow/>
 * Ordinal Outcomes Are Superior to Binary Outcomes for Designing and Evaluating Clinical Trials in Compensated Cirrhosis - <https://pmc.ncbi.nlm.nih.gov/articles/PMC11090179/>
+* Making Sense of Hierarchical Composite End Points in Randomized Clinical Trials-A Primer for Infectious Diseases Clinicians and Researchers - <https://pubmed.ncbi.nlm.nih.gov/40512968/>
 
 ### Zero inflated data
 
@@ -1688,7 +1758,9 @@ Common statistical tests are linear models (or: how to teach stats) - [https://l
 * Principles of Effective Data Visualization - [https://www.sciencedirect.com/science/article/pii/S2666389920301896#fig1](https://www.sciencedirect.com/science/article/pii/S2666389920301896#fig1)
 * Same Stats, Different Graphs: Generating Datasets with Varied Appearance and Identical Statistics through Simulated Annealing - [https://dl.acm.org/doi/pdf/10.1145/3025453.3025912](https://dl.acm.org/doi/pdf/10.1145/3025453.3025912)
 * Friends Don't Let Friends Make Bad Graphs - <https://github.com/cxli233/FriendsDontLetFriends>
-
+* nullabor package (functions to support quantifying the significance of structure seen in plots of data) - <https://cran.r-project.org/web/packages/nullabor/vignettes/nullabor.html>
+* tourr: tour methods for multivariate data visualisation - <https://ggobi.github.io/tourr/index.html>
+* brolgar (browse over longitudinal data graphically and analytically in R) - <https://brolgar.njtierney.com/>
 
 ### Latent variable modelling
 
@@ -1745,9 +1817,11 @@ Common statistical tests are linear models (or: how to teach stats) - [https://l
 * Synthetic Data Generation for NCAA Basketball Performance Analytics - <https://link.springer.com/chapter/10.1007/978-3-032-27272-0_17>
 * Synthetic data generation in sport: A framework for design, privacy, utility, fidelity, and deployment - <https://journals.sagepub.com/doi/full/10.1177/22150218261474554>
 * Synthetic Data Generation for NCAA Basketball Performance Analytics - <https://link.springer.com/chapter/10.1007/978-3-032-27272-0_17>
+* Model quality in football: Quantifying the quality of an Expected Threat model - <https://arxiv.org/abs/2604.21087>
 
 * Modern Data Science in R Chapter on Simulation - <https://mdsr-book.github.io/mdsr2e/ch-simulation.html>
 * Using simulation studies to evaluate statistical methods - <https://onlinelibrary.wiley.com/doi/full/10.1002/sim.8086>
+* This is how we do modern frequentist statistics: Using fake-data simulation to understand what can happen in a study - <https://statmodeling.stat.columbia.edu/2026/09/14/this-is-modern-frequentist-statistics-using-fake-data-simulation-to-understand/>
 
 #### Synthetic consumers
 
@@ -1775,6 +1849,7 @@ Common statistical tests are linear models (or: how to teach stats) - [https://l
 * The Cascadia Symposium on Statistics in Sports (CASSIS) <http://www.cascadiasports.com/>
 * UConn Sports Analytics Symposium (UCSAS) - <https://uconnsportsanalytics.org/>
 * Workshop on Machine Learning and Data Mining for Sports Analytics - <https://dtai.cs.kuleuven.be/events/MLSA24/>
+  * MSLA 2026 papers - <https://dtai.cs.kuleuven.be/events/MLSA26/schedule.php>
 * International Symposium on Computer Science in Sport (IACSS) - <https://iacssconference.org/>
 * International Sports Analytics Conference and Exhibition (ISACE) - <https://formal-analysis.com/isace/2025>
 * UCD Smurfit School of Business Sports Analytics Conference - <https://sites.google.com/view/ucd-ssac/home>
@@ -1785,6 +1860,7 @@ Common statistical tests are linear models (or: how to teach stats) - [https://l
 * [http://large-scale-sports-analytics.org](http://large-scale-sports-analytics.org)
 * LISS Football Analytics Symposium - <https://www.kuleuven.be/liss/events/liss-football-analytics-symposium>
 * icSPORTS - <https://icsports.scitevents.org/>
+* Midwest Sports Analytics Meeting - <https://goodmanr.wixsite.com/mwsportsanalytics>
 
 
 ### Learning Bayesian Statistics Podcast
